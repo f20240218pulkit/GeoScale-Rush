@@ -1,5 +1,7 @@
 # GeoScale Rush — local source
 
+**Play the live game:** [https://geo-scale-rush.vercel.app/](https://geo-scale-rush.vercel.app/)
+
 This package contains all the game source and the complete bundled map dataset.
 The game files are identical to the original implementation. No npm install,
 framework, API key, external map service, or build step is required.
